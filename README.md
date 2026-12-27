@@ -1,7 +1,7 @@
 # Hi, I'm Janardan Singh Parihar
 
 **Senior Software Engineer — Performance Engineering, SRE & GenAI Systems**  
-Bengaluru, India · 10+ years across **Blue Yonder** & **Oracle**
+Bengaluru, India · 10+ years in enterprise performance engineering, reliability & distributed systems
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-janardan--portfolio.cloud.run-0F6259?style=flat-square)](https://janardan-portfolio.cloud.run)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fjediubuntu-0A66C2?style=flat-square)](https://www.linkedin.com/in/jediubuntu/)
@@ -10,7 +10,7 @@ Bengaluru, India · 10+ years across **Blue Yonder** & **Oracle**
 
 ---
 
-### Headline Production Impact
+### Focus & Impact Highlights
 - **35% faster p95 latency** via database, connection pool, and Kubernetes resource tuning under JMeter & LoadRunner load tests.
 - **60%+ infrastructure cost reduction** through service virtualization and Snowflake query & warehouse right-sizing.
 - **30% lower MTTR** across 11+ blameless postmortems paired with SLI/SLO error budgets, Grafana/ELK, and Dynatrace APM.
@@ -38,6 +38,6 @@ Bengaluru, India · 10+ years across **Blue Yonder** & **Oracle**
 ### Core Stack
 - **Performance & Testing:** JMeter, LoadRunner, Locust, Playwright, Lighthouse, Postman
 - **GenAI & Evaluation:** GenAI Application Performance Testing, Embeddings-Based LLM Evaluation, Cost/Token Optimization
-- **Data & Cloud:** Snowflake (Query & Warehouse Sizing), Oracle Database, MySQL, OCI, AWS Lambda
+- **Data & Cloud:** Snowflake (Query & Warehouse Sizing), SQL Databases, Cloud Infrastructure, AWS Lambda
 - **Platform & SRE:** Kubernetes, Docker, Kafka, Zookeeper, Grafana, Prometheus, ELK, InfluxDB, Dynatrace APM, CI/CD
 - **Languages:** Python, SQL, Shell, JavaScript, C, Java
